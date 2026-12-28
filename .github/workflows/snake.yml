@@ -2,7 +2,7 @@ name: Generate Snake
 
 on:
   schedule:
-    # Runs once a day at 18:00 UTC (11:30 PM IST). Adjust as you like.
+    # Runs once a day at 18:00 UTC (11:30 PM IST)
     - cron: "0 18 * * *"
   workflow_dispatch:
 
